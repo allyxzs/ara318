@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="310" viewBox="0 0 1120 310" role="img" aria-labelledby="title desc">
+ <title id="title">ARA 318 · ProbabiliX</title><desc id="desc">Curva de distribuição de probabilidade binomial e pontos de dados luminosos.</desc>
+ <defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11162d"/><stop offset="1" stop-color="#192a4c"/></linearGradient>
+  <linearGradient id="curve" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#38d9b4"/><stop offset="1" stop-color="#9d8cff"/></linearGradient>
+  <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#46d9b6" stop-opacity=".5"/><stop offset="1" stop-color="#46d9b6" stop-opacity="0"/></linearGradient>
+ </defs>
+ <rect width="1120" height="310" rx="32" fill="url(#bg)"/>
+ <g stroke="#a2b0d3" stroke-opacity=".15"><path d="M40 72H376M40 112H376M40 152H376M40 192H376M40 232H376M80 48V260M120 48V260M160 48V260M200 48V260M240 48V260M280 48V260M320 48V260M360 48V260"/></g>
+ <path d="M60 252C95 248 116 230 144 196S191 116 221 94S267 70 296 94S349 162 371 222V260H60Z" fill="url(#fill)"/>
+ <path d="M60 252C95 248 116 230 144 196S191 116 221 94S267 70 296 94S349 162 371 222" fill="none" stroke="url(#curve)" stroke-width="7" stroke-linecap="round"/>
+ <g fill="#f4f6ff"><circle cx="144" cy="196" r="6"/><circle cx="221" cy="94" r="7"/><circle cx="296" cy="94" r="7"/><circle cx="371" cy="222" r="6"/></g>
+ <path d="M420 52V258" stroke="#45d9b7" stroke-width="5" stroke-linecap="round"/>
+ <text x="468" y="143" fill="#f4f6ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="82" font-weight="800" letter-spacing="4">ARA <tspan fill="#a08bff">318</tspan></text>
+ <text x="477" y="204" fill="#b8c4e1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="28" letter-spacing="7">PROBABILIX · BINOMIAL LAB</text>
+ <text x="477" y="248" fill="#5be0c0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" letter-spacing="4">CHANCE · DISTRIBUIÇÃO · DADOS</text>
+</svg>

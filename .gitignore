@@ -1,0 +1,6 @@
+/_build/
+/deps/
+/ara318
+/cover/
+*.ez
+.DS_Store

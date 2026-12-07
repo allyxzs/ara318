@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="670" viewBox="0 0 1200 670" role="img" aria-labelledby="title">
+ <title id="title">ARA 318 calculando uma distribuição binomial</title>
+ <rect width="1200" height="670" rx="24" fill="#0b1020"/><path d="M24 0h1152a24 24 0 0 1 24 24v48H0V24A24 24 0 0 1 24 0" fill="#1a2140"/>
+ <circle cx="35" cy="36" r="8" fill="#ff6876"/><circle cx="64" cy="36" r="8" fill="#ffca5c"/><circle cx="93" cy="36" r="8" fill="#50d6a5"/>
+ <text x="600" y="43" text-anchor="middle" fill="#aeb9dd" font-family="Arial,sans-serif" font-size="17">ara318 · terminal</text>
+ <g font-family="DejaVu Sans Mono,Consolas,monospace" font-size="19">
+  <text x="48" y="117" fill="#51dfbb">$</text><text x="76" y="117" fill="#f0f3ff">./ara318 binomial --n 10 --p 0.5 --k 4</text>
+  <text x="48" y="167" fill="#b7a2ff">╭──────────────────────────────────────────────────╮</text>
+  <text x="48" y="198" fill="#b7a2ff">│</text><text x="80" y="198" fill="#f0f3ff">ARA 318 · BINOMIAL PROBABILITY LAB</text><text x="555" y="198" fill="#b7a2ff">│</text>
+  <text x="48" y="229" fill="#b7a2ff">╰──────────────────────────────────────────────────╯</text>
+  <text x="65" y="273" fill="#aeb9dd">Trials                 </text><text x="354" y="273" fill="#f0f3ff">n = 10</text>
+  <text x="65" y="303" fill="#aeb9dd">Chance per trial       </text><text x="354" y="303" fill="#f0f3ff">p = 0.50000000</text>
+  <text x="65" y="333" fill="#aeb9dd">Event                  </text><text x="354" y="333" fill="#58dfbd">P(X = 4)</text>
+  <text x="65" y="363" fill="#aeb9dd">Probability            </text><text x="354" y="363" fill="#f0f3ff">0.20507813 (20.50781250%)</text>
+  <text x="65" y="393" fill="#aeb9dd">Cumulative P(X &lt;= 4)  </text><text x="354" y="393" fill="#f0f3ff">0.37695313</text>
+  <text x="65" y="438" fill="#b7a2ff">EXPECTED VALUES</text>
+  <text x="65" y="470" fill="#dce4ff">Mean 5.00000000  ·  Variance 2.50000000  ·  Std dev 1.58113883</text>
+  <text x="65" y="520" fill="#58dfbd">PROBABILITY NEAR THE EVENT</text>
+  <text x="65" y="553" fill="#8996bb">k=  2  ██████</text><text x="260" y="553" fill="#dce4ff">0.04394531</text>
+  <text x="65" y="583" fill="#8996bb">k=  3  ███████████████</text><text x="260" y="583" fill="#dce4ff">0.11718750</text>
+  <text x="65" y="613" fill="#58dfbd">k=  4  █████████████████████████  0.20507813  ◀</text>
+ </g>
+</svg>
